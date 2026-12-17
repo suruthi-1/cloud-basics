@@ -10,7 +10,6 @@ An introduction to cloud computing and the three major providers.
 ## Files
 | File | Description |
 |---|---|
-| [Week1_Cloud_Basics.pdf](Week1_Cloud_Basics.pdf) | Report (view in the browser) |
 | [Week1_Cloud_Basics.docx](Week1_Cloud_Basics.docx) | Editable Word version |
 
 ## Summary
